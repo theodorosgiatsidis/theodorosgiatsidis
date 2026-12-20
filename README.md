@@ -14,7 +14,7 @@
 
 ---
 
-### 🧑‍💻 About me
+### 🧑‍💻 About me!
 - 💼 **Full Stack Developer** at [Choose](https://choosead.gr)
 - 🛠️ I build web and mobile apps end to end: UI, APIs, data, deploy
 - 🎓 BSc Computer Science, [University of Thessaly](https://www.uth.gr/en), Lamia 🇬🇷
